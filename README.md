@@ -2,6 +2,10 @@
 
 입주·이사청소를 하는 분을 위한 빈 서식 세 가지입니다. 기본 요금과 선택 작업을 나눠 견적을 내고, 작업 전후에 같은 곳을 찍었는지 표시하세요. 아래 파일은 가입 없이 무료로 받을 수 있습니다.
 
+**[현장도구 한 번에 받기 · ZIP](https://github.com/arden-deq/machimcut-templates/releases/download/v1.1.0/machimcut-field-kit.zip)**　·　[휴대폰 화면으로 따라 하는 사용법 · PDF 6쪽](https://github.com/arden-deq/machimcut-templates/releases/download/v1.1.0/field-manual.pdf)
+
+압축을 풀고 ‘00-시작하기’를 읽어 보세요. 엑셀과 PDF 빈 서식 세 가지, 사용설명서, 35초 영상, 견적서와 전후 사진 예시가 들어 있습니다. 예시 사진은 AI로 만들었고, 금액은 계산 방법을 보여주기 위한 가상 단가입니다.
+
 | 파일 | 사용 방법 |
 | --- | --- |
 | [청소 견적서 엑셀](web/public/examples/estimate.xlsx?raw=1) | 총액을 적거나 평당 단가로 계산합니다. 입력용과 고객용 시트가 구분돼 있습니다. |
