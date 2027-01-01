@@ -2,7 +2,7 @@
 
 입주·이사청소를 하는 분을 위한 빈 서식 세 가지입니다. 기본 요금과 선택 작업을 나눠 견적을 내고, 작업 전후에 같은 곳을 찍었는지 표시하세요. 아래 파일은 가입 없이 무료로 받을 수 있습니다.
 
-**[현장도구 한 번에 받기 · ZIP](https://github.com/arden-deq/machimcut-templates/releases/download/v1.1.0/machimcut-field-kit.zip)**　·　[휴대폰 화면으로 따라 하는 사용법 · PDF 6쪽](https://github.com/arden-deq/machimcut-templates/releases/download/v1.1.0/field-manual.pdf)
+**[현장도구 한 번에 받기 · ZIP](https://github.com/arden-deq/machimcut-templates/releases/download/v1.2.0/machimcut-field-kit.zip)**　·　[휴대폰 화면으로 따라 하는 사용법 · PDF 6쪽](https://github.com/arden-deq/machimcut-templates/releases/download/v1.2.0/field-manual.pdf)
 
 압축을 풀고 ‘00-시작하기’를 읽어 보세요. 엑셀과 PDF 빈 서식 세 가지, 사용설명서, 35초 영상, 견적서와 전후 사진 예시가 들어 있습니다. 예시 사진은 AI로 만들었고, 금액은 계산 방법을 보여주기 위한 가상 단가입니다.
 
@@ -19,7 +19,7 @@
 3. **인쇄 가능**이 뜨면 **고객용 견적서** 시트만 골라 PDF로 저장하세요. 인쇄 미리보기에서 금액, 날짜와 줄바꿈을 확인하고, 고객에게는 PDF만 전달하세요. 회색 칸은 현재 계산에 사용하지 않습니다. 양식은 매크로 없이 동작합니다.
 4. **선택 작업 확인**이 보이면 이름이 겹치거나 이름과 금액 한쪽이 비어 있는지 확인하세요. 잘못된 값을 붙여 넣으면 고객용 금액을 비웁니다. 앱에 따라 수식 자동 계산을 켜야 할 수 있습니다.
 
-휴대폰에서는 [청소 견적서 만들기](https://machimcut.jdnam.chatgpt.site/estimate?from=github)에서 바로 JPG도 만들 수 있습니다. **추가 작업과 요금 → 단가표 붙여넣기**에 엑셀의 작업 이름과 금액 두 열을 복사하세요. 기본 요금과 청소 범위는 한 번 더 확인해 주세요.
+휴대폰에서는 [청소 견적서 만들기](https://machimcut.allmightdev.com/estimate?from=github)에서 바로 JPG도 만들 수 있습니다. **추가 작업과 요금 → 단가표 붙여넣기**에 엑셀의 작업 이름과 금액 두 열을 복사하세요. 기본 요금과 청소 범위는 한 번 더 확인해 주세요.
 
 ## 검수표 사용법
 
@@ -27,7 +27,7 @@
 2. 청소 전에 구역별로 사진을 찍고, 청소 후에도 같은 위치에서 같은 순서로 찍으세요. 기존 하자나 추가 확인이 필요한 부분은 종이 아래쪽에 적으세요.
 3. 사진 두 장이 제대로 짝지어졌는지 확인하고, 다른 집 사진과 얼굴·문패·도어록 번호가 보이는 사진은 골라내세요.
 
-[구역을 골라 전후 사진 만들기](https://machimcut.jdnam.chatgpt.site/photo-guide?from=github#checklist)
+[구역을 골라 전후 사진 만들기](https://machimcut.allmightdev.com/photo-guide?from=github#checklist)
 
 [![주방부터 세탁실까지 12개 구역의 사진과 검수 여부를 기록하는 A4 한 장 미리보기](preview.png)](web/public/examples/checklist.pdf?raw=1)
 
@@ -35,7 +35,7 @@
 
 엑셀에서 B열에는 작업 이름을, C열에는 원 단위 금액을 입력하세요. 구역과 작업 단위를 이름에 함께 적으면 같은 작업을 구별하기 쉽습니다. D열에는 팀 내부용 메모만 적습니다. 중복된 이름이나 잘못된 금액을 고친 뒤 E열의 표시를 확인하세요.
 
-이번 현장에서 안내할 B열과 C열의 행만 복사한 뒤 [추가 요금 안내 문구 만들기](https://machimcut.jdnam.chatgpt.site/extra-fee?from=github#rates)에서 **단가표 붙여넣기**를 누르세요. 기본 요금과 선택 작업을 나눠서 안내하고, 고객의 답장을 받은 뒤 실제로 진행한 작업만 합산하세요.
+이번 현장에서 안내할 B열과 C열의 행만 복사한 뒤 [추가 요금 안내 문구 만들기](https://machimcut.allmightdev.com/extra-fee?from=github#rates)에서 **단가표 붙여넣기**를 누르세요. 기본 요금과 선택 작업을 나눠서 안내하고, 고객의 답장을 받은 뒤 실제로 진행한 작업만 합산하세요.
 
 단가표에는 정해진 표준 요금이 없습니다. 예시 금액은 실제 작업 조건에 맞게 바꿔 주세요. 엑셀 단가표와 검수표는 무료이며, 마침컷에서 별도로 안내하는 로고·단가표 맞춤 제작은 선택 사항입니다.
 

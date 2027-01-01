@@ -10,7 +10,7 @@ import xlsxwriter
 
 ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "web/public/examples/rates.xlsx"
-ORIGIN = os.environ.get("MACHIM_ORIGIN", "https://machimcut.jdnam.chatgpt.site").rstrip(
+ORIGIN = os.environ.get("MACHIM_ORIGIN", "https://machimcut.allmightdev.com").rstrip(
     "/"
 )
 if (
@@ -43,7 +43,7 @@ def build():
         sheet.fit_to_pages(1, 1)
         sheet.print_area("A1:E33")
         sheet.set_zoom(90)
-        sheet.set_tab_color("#007354")
+        sheet.set_tab_color("#3D720C")
         sheet.freeze_panes(8, 1)
         sheet.set_selection("B9")
         sheet.set_default_row(29)
@@ -55,37 +55,37 @@ def build():
                 {
                     "font_name": "Malgun Gothic",
                     "font_size": 11,
-                    "font_color": "#19362D",
+                    "font_color": "#1A1C20",
                     "valign": "vcenter",
                     **overrides,
                 }
             )
 
-        title = fmt(font_size=19, bold=True, font_color="#0C4935", indent=1)
-        tagline = fmt(font_size=10, font_color="#375950", indent=1)
-        left = fmt(bg_color="#EDF5F0", bold=True, indent=1)
-        right = fmt(bg_color="#EDF5F0", bold=True, align="center")
+        title = fmt(font_size=19, bold=True, font_color="#2B5508", indent=1)
+        tagline = fmt(font_size=10, font_color="#555D6D", indent=1)
+        left = fmt(bg_color="#EAF9D5", bold=True, indent=1)
+        right = fmt(bg_color="#EAF9D5", bold=True, align="center")
         strong = fmt(
-            fg_color="#105A44",
+            fg_color="#2B5508",
             pattern=1,
             font_color="#FFFFFF",
             align="center",
             bold=True,
         )
-        hint = fmt(font_color="#405D55", font_size=10, indent=1)
-        note = fmt(font_color="#294D43", font_size=10, bg_color="#EFF5F2", indent=1)
-        link = fmt(font_color="#00664D", underline=1, bold=True, indent=1)
-        line = {"bottom": 1, "bottom_color": "#D9E6E1", "shrink": True}
+        hint = fmt(font_color="#555D6D", font_size=10, indent=1)
+        note = fmt(font_color="#2A3038", font_size=10, bg_color="#F7F8F9", indent=1)
+        link = fmt(font_color="#3D720C", underline=1, bold=True, indent=1)
+        line = {"bottom": 1, "bottom_color": "#DCDEE3", "shrink": True}
         number = fmt(
-            **line, font_color="#497264", align="center", num_format="00", font_size=10
+            **line, font_color="#555D6D", align="center", num_format="00", font_size=10
         )
-        name = fmt(**line, indent=1, bg_color="#F2F8F5", align="left", num_format="@")
+        name = fmt(**line, indent=1, bg_color="#F3FBE7", align="left", num_format="@")
         cash = fmt(
-            **line, indent=1, bg_color="#F2F8F5", num_format="General", align="right"
+            **line, indent=1, bg_color="#F3FBE7", num_format="General", align="right"
         )
         extra = fmt(**line, indent=1, align="left", font_size=10, num_format="@")
         verdict = fmt(
-            **line, align="center", font_size=10, font_color="#00634A", bold=True
+            **line, align="center", font_size=10, font_color="#3D720C", bold=True
         )
         problem = book.add_format({"bg_color": "#FCEBE6", "font_color": "#912F16"})
         sheet.set_row(0, 35)
@@ -103,7 +103,7 @@ def build():
         sheet.merge_range(
             "C5:D5",
             "",
-            fmt(**line, align="center", bg_color="#F2F8F5", num_format="yyyy-mm-dd"),
+            fmt(**line, align="center", bg_color="#F3FBE7", num_format="yyyy-mm-dd"),
         )
         sheet.write_formula(
             "E5",

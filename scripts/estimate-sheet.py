@@ -9,7 +9,7 @@ from urllib.parse import urlsplit
 import xlsxwriter
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_ORIGIN = "https://machimcut.jdnam.chatgpt.site"
+DEFAULT_ORIGIN = "https://machimcut.allmightdev.com"
 DEST = ROOT / "web/public/examples/estimate.xlsx"
 ENTRY, PRINT = "견적 입력", "고객용 견적서"
 TYPES = ["입주청소", "이사청소", "거주청소", "정기청소", "청소"]
@@ -17,8 +17,8 @@ METHODS = ["총액 입력", "평당 계산"]
 BASIS = ["공급면적", "전용면적"]
 START, END = 15, 34
 MAX_WON = 99999999
-INK, MUTED, GREEN = "#112723", "#455E55", "#006449"
-WASH, INPUT, PINE, RULE = "#F0F6F3", "#E4F5EE", "#004732", "#C8DCD3"
+INK, MUTED, GREEN = "#1A1C20", "#555D6D", "#3D720C"
+WASH, INPUT, PINE, RULE = "#F3FBE7", "#EAF9D5", "#2B5508", "#DCDEE3"
 
 
 def style(book, **options):

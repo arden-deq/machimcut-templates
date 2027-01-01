@@ -26,7 +26,7 @@ assert.ok(
 );
 const escapeText = (value) =>
   value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
-const defaultOrigin = "https://machimcut.jdnam.chatgpt.site";
+const defaultOrigin = "https://machimcut.allmightdev.com";
 const origin = new URL(process.env.MACHIM_ORIGIN || defaultOrigin).origin;
 assert.ok(origin.startsWith("https://"), "Set a public HTTPS address for the printed link.");
 const url = origin + "/photo-guide?from=qr#checklist";
@@ -34,7 +34,7 @@ const qr = await QRCode.toDataURL(url, {
   width: 328,
   margin: 3,
   errorCorrectionLevel: "Q",
-  color: { dark: "#0c382bff", light: "#ffffffff" },
+  color: { dark: "#172b0aff", light: "#ffffffff" },
 });
 const file = async (path, type) =>
   "data:" + type + ";base64," + (await readFile("public/" + path)).toString("base64");
@@ -65,36 +65,36 @@ const html = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>
 @font-face{font-family:P;src:url("${font}") format('woff2');font-weight:100 900}
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:210mm;font:500 15px/1.4 P,sans-serif;letter-spacing:-.02em;color:#172d26;word-break:keep-all;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+html,body{width:210mm;font:500 15px/1.4 P,sans-serif;letter-spacing:-.02em;color:#1a1c20;word-break:keep-all;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
 main{width:210mm;height:296.6mm;padding:11mm 12.5mm 10.5mm;display:flex;flex-direction:column}
 header,.fields,.end,footer,a{display:flex;align-items:center}
 header{justify-content:space-between}
 header div{display:flex;align-items:center;gap:7px;font-size:20px;font-weight:800;letter-spacing:-.05em}
 header img{width:30px;height:30px}
-header p{color:#356054;font-weight:640;font-size:14px}
+header p{color:#555d6d;font-weight:640;font-size:14px}
 h1{font-size:34px;letter-spacing:-.046em;line-height:1.25;margin:20px 0 6px}
-.intro{color:#425951;font-size:15px}
+.intro{color:#555d6d;font-size:15px}
 .fields{gap:30px;margin:20px 0 18px;}
 .fields p{font-weight:650;flex:1;display:flex;align-items:center;gap:13px}
 .fields .line{flex:1;border-bottom:1px solid #83968e;min-height:23px;color:#6b8078;font-size:13px;font-weight:450;text-align:right;white-space:pre}
 table{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
 col:first-child{width:155px}col.check{width:69px}
-thead th{background:#115740;color:white;height:35px;font-size:14px;font-weight:650}
+thead th{background:#3d720c;color:white;height:35px;font-size:14px;font-weight:650}
 th:nth-child(-n+2){text-align:left;padding-left:10px}
-tbody th,tbody td{height:40px;border-bottom:1px solid #c8d6d0}
-tbody th{font-weight:650}th span{display:inline-block;color:#526e63;font-weight:530;font-size:13px;width:27px}
-td:nth-child(2){text-align:left;padding-left:10px;font-size:14px;color:#3e574e}
+tbody th,tbody td{height:40px;border-bottom:1px solid #dcdee3}
+tbody th{font-weight:650}th span{display:inline-block;color:#555d6d;font-weight:530;font-size:13px;width:27px}
+td:nth-child(2){text-align:left;padding-left:10px;font-size:14px;color:#555d6d}
 td{text-align:center}
 i{display:inline-block;width:17px;height:17px;vertical-align:middle}
 h2{font-size:18px;margin:19px 0 1px;font-weight:740}
 .notes{margin:0 0 13px}
-.notes p{height:33px;border-bottom:1px solid #aabeb6}
+.notes p{height:33px;border-bottom:1px solid #dcdee3}
 .end{font-weight:600;gap:21px;font-size:14px}
 .end div{display:flex;align-items:center;gap:8px}
-footer{margin-top:auto;border-top:2px solid #145c46;padding-top:9px;justify-content:space-between}
+footer{margin-top:auto;border-top:2px solid #3d720c;padding-top:9px;justify-content:space-between}
 footer h2{font-size:17px;line-height:1.4;margin:0 0 3px}
-footer p{color:#486159;font-size:13px;line-height:1.5}
-a{color:#006346;text-decoration:none;gap:12px;font-size:13.5px;font-weight:680;line-height:1.5}
+footer p{color:#555d6d;font-size:13px;line-height:1.5}
+a{color:#3d720c;text-decoration:none;gap:12px;font-size:13.5px;font-weight:680;line-height:1.5}
 a img{width:82px;height:82px}
 </style></head><body><main>
 <header><div><img src="${mark}" alt="">마침컷</div><p>작업 전 사진부터 마무리 확인까지</p></header>
